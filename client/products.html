@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Products</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="topbar">
+    <a href="index.html" class="logo-link">Phone Accessories Shop</a>
+    <div class="topbar-links">
+      <a href="add-product.html">Add Product</a>
+      <a href="orders.html">Orders</a>
+    </div>
+  </div>
+
+  <section class="page-hero">
+    <p class="small-label">Browse Products</p>
+    <h1 class="page-title">Our Products</h1>
+    <p class="page-subtitle">
+      Discover modern accessories with simple design and practical use.
+    </p>
+  </section>
+
+  <div class="container">
+    <div class="search-box nice-search">
+      <input type="text" id="searchInput" placeholder="Search products by name..." />
+      <button onclick="searchProducts()">Search</button>
+      <button onclick="loadProducts()">Reset</button>
+    </div>
+
+    <div id="products-container" class="grid"></div>
+
+    <div class="page-bottom-link">
+      <a class="back-link" href="index.html">← Back to Home</a>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

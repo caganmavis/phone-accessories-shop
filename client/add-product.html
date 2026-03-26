@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Add Product</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="topbar">
+    <a href="/" class="logo-link">Phone Accessories Shop</a>
+    <div class="topbar-links">
+      <a href="products.html">Products</a>
+      <a href="orders.html">Orders</a>
+    </div>
+  </div>
+
+  <section class="page-hero small-page-hero">
+    <p class="small-label">Manage Store</p>
+    <h1 class="page-title">Add New Product</h1>
+    <p class="page-subtitle">
+      Create a new product with name, price, image, and description.
+    </p>
+  </section>
+
+  <div class="container">
+    <form id="productForm" class="beautiful-form">
+      <div class="form-row">
+        <label for="name">Product Name</label>
+        <input type="text" id="name" placeholder="e.g. Wireless Charger" required />
+      </div>
+
+      <div class="form-row">
+        <label for="price">Price</label>
+        <input type="number" id="price" placeholder="e.g. 499" required />
+      </div>
+
+      <div class="form-row">
+        <label for="imageUrl">Image URL</label>
+        <input type="text" id="imageUrl" placeholder="Paste image link here" />
+      </div>
+
+      <div class="form-row">
+        <label for="description">Description</label>
+        <textarea id="description" placeholder="Write a short product description"></textarea>
+      </div>
+
+      <button type="submit" class="main-btn">Add Product</button>
+      <p id="message" class="message"></p>
+    </form>
+
+    <div class="page-bottom-link">
+      <a class="back-link" href="/">← Back Home</a>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
